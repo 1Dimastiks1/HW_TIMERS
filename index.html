@@ -8,20 +8,23 @@
 </head>
 <body>
 
-  <section class="timer-card">
-    <h2>Завдання 1: Таймер на 1 годину</h2>
-    <div id="timer1-display" class="display">60 хв</div>
-    <p id="timer1-message" class="message"></p>
-    <button id="timer1-start">Запустити</button>
-  </section>
+  <main class="container">
+    <section class="card">
+      <h2>Завдання 1: Таймер на 1 годину</h2>
+      <div id="timer1" class="timer-display">01:00</div>
+      <div id="message1" class="message"></div>
+      <button id="start1" class="btn">Старт</button>
+    </section>
 
+    <section class="card">
+      <h2>Завдання 2: Таймер на 30 секунд</h2>
+      <div id="timer2" class="timer-display">30.000</div>
+      <div class="controls">
+        <button id="restart2" class="btn">Почати знову</button>
+      </div>
+    </section>
+  </main>
 
-  <section class="timer-card">
-    <h2>Завдання 2: Таймер на 30 секунд</h2>
-    <div id="timer2-display" class="display">30.000 с</div>
-    <button id="timer2-restart" disabled>Почати знову</button>
-  </section>
-
-  <script src="./main.js" type="module"></script>
+  <script src="./main.js"></script>
 </body>
 </html>
